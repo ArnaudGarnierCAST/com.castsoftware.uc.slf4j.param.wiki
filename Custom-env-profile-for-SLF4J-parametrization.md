@@ -34,5 +34,5 @@ These parametrization rules will prevent External Link engine (grep tool) to dra
 This will avoid to overcrowd the list of dynamic links the AI admin has to validate in DLM (Dynamic Link Manager).
 
 # Limitations
-Current version does not parametrize logger methods using the Marker parameter.
+Current version **does not** parametrize logger methods using the **Marker** parameter.
 They can be added at will.
