@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://github.com/ArnaudGarnierCAST/com.castsoftware.uc.slf4j.param/blob/master/com.castsoftware.uc.slf4j.param.png?raw=true" width="350"/>
+</p>
 # Description
 Simple Logging Facade for Java (SLF4J) is a popular JEE framework for logging. See reference at [Simple Logging Facade for Java (SLF4J)](http://www.slf4j.org/)
 This extension provides an **Environment Profile export file (.aex)** for this popular logging framework.
