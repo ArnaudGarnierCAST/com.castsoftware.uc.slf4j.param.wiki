@@ -1,6 +1,6 @@
 # Description
 Simple Logging Facade for Java (SLF4J) is a popular JEE framework for logging. See reference at [Simple Logging Facade for Java (SLF4J)](http://www.slf4j.org/)
-This extention provides an Environment Profile export file (.aex) for this popular logging framework.
+This extension provides an **Environment Profile export file (.aex)** for this popular logging framework.
 AIP 7.0.x to 8.2.0 provides support for Java Logging API (java.util.logging, JUL),  Log4j and Apache Commons Logging APIs, but not for SLF4J. This environment profile fills the gap.
 This Environment Profile contains parametrization rules focusing on Logger API, for the most common methods signature. Methods using Marker are not yet configured in the env profile.
 In what situation should you install this extension?
@@ -13,7 +13,7 @@ This can be detected:
       <groupId>org.slf4j</groupId>
       <artifactId>slf4j-api</artifactId>
     </dependency>
-*from presence in Analysis Service of external class and methods from package org.slf4j
+* from presence in Analysis Service of external class and methods from package org.slf4j
 
 # SLF4J version support
 All versions of SLF4j are supported
