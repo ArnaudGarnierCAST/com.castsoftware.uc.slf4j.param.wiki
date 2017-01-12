@@ -23,14 +23,16 @@ All AIP versions AIP 7.0.x to 8.2.0 are supported
 # CAST AIP compatibility
 not applicable.
 # Installation instructions
-**Import** : Edit Analysis Service, and use tab Environment Profile / Import... to import the **.aex file** provided here.
-**Add** this custom environment profile at Application level :
-**Edit** Application
-go to **Frameworks panel**
-In Custom J2EE Environment profiles, click **Add...**, and select the SLF4J env profile in the list.
+* **Import** : Edit Analysis Service, and use tab Environment Profile / Import... to import the **.aex file** provided here.
+* **Add** this custom environment profile at Application level :
+    * **Edit** Application
+    * go to **Frameworks panel**
+    * in Custom J2EE Environment profiles, click **Add...**, and select the SLF4J env profile in the list.
+
 # What results can you expect?
 These parametrization rules will prevent External Link engine (grep tool) to draw Use links towards DB objects whose name are found in argument's strings.
 This will avoid to overcrowd the list of dynamic links the AI admin has to validate in DLM (Dynamic Link Manager).
+
 # Limitations
 Current version does not parametrize logger methods using the Marker parameter.
 They can be added at will.
