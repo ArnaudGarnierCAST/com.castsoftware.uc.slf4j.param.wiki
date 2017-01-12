@@ -14,8 +14,10 @@ This can be detected:
       <artifactId>slf4j-api</artifactId>
     </dependency>
 *from presence in Analysis Service of external class and methods from package org.slf4j
+
 # SLF4J version support
 All versions of SLF4j are supported
+
 # CAST AIP compatibility
 All AIP versions AIP 7.0.x to 8.2.0 are supported
 # CAST AIP compatibility
