@@ -1,7 +1,6 @@
 <p align="center">
   <img src="https://github.com/ArnaudGarnierCAST/com.castsoftware.uc.slf4j.param/blob/master/com.castsoftware.uc.slf4j.param.png?raw=true width="350""/>
 </p>
-![](https://github.com/ArnaudGarnierCAST/com.castsoftware.uc.slf4j.param/blob/master/com.castsoftware.uc.slf4j.param.png)
 # Description
 Simple Logging Facade for Java (SLF4J) is a popular JEE framework for logging. See reference at [Simple Logging Facade for Java (SLF4J)](http://www.slf4j.org/)
 This extension provides an **Environment Profile export file (.aex)** for this popular logging framework.
@@ -21,12 +20,11 @@ This can be detected:
 * from presence in Analysis Service of external class and methods from package org.slf4j
 
 # SLF4J version support
-All versions of SLF4j are supported
+All versions of SLF4j are supported, from 1.0 to 1.7.x.
 
 # CAST AIP compatibility
 All AIP versions AIP 7.0.x to 8.2.0 are supported
-# CAST AIP compatibility
-not applicable.
+
 # Installation instructions
 * **Import** : Edit Analysis Service, and use tab Environment Profile / Import... to import the **.aex file** provided here.
 * **Add** this custom environment profile at Application level :
@@ -39,5 +37,4 @@ These parametrization rules will prevent External Link engine (grep tool) to dra
 This will avoid to overcrowd the list of dynamic links the AI admin has to validate in DLM (Dynamic Link Manager).
 
 # Limitations
-Current version **does not** parametrize logger methods using the **Marker** parameter.
-They can be added at will.
+Current version **does not** parametrize logger methods decorated decorated with Marker data (using the **Marker** parameter). They can be added at will.
