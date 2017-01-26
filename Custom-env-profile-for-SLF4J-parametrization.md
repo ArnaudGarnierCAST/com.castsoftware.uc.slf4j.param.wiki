@@ -14,11 +14,13 @@ This can be detected:
   * from the application survey
   * from the presence of JAR, for instance : slf4j-api-1.7.5.jar
   * from the presence of slf4j-api dependency in Maven pom.xml file
+
    `<dependency>
       <groupId>org.slf4j</groupId>
       <artifactId>slf4j-api</artifactId>
     </dependency>`
   * from the presence of following import in .java source files:
+
 `import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;`
 * After analysis :
@@ -43,4 +45,4 @@ These parametrization rules will prevent External Link engine (grep tool) to dra
 This will avoid to overcrowd the list of dynamic links the AI admin has to validate in DLM (Dynamic Link Manager).
 
 # Limitations
-Current version **does not** parametrize logger methods decorated decorated with Marker data (using the **Marker** parameter). They can be added at will.
+Current version **does not** parametrize logger methods decorated with Marker data (using the **Marker** parameter). They can be added at will.
