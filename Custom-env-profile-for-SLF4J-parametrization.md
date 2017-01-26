@@ -15,13 +15,14 @@ This can be detected:
   * from the presence of JAR, for instance : slf4j-api-1.7.5.jar
   * from the presence of slf4j-api dependency in Maven pom.xml file
 
-   `<dependency>`
+    `<dependency>`
       `<groupId>org.slf4j</groupId>`
       `<artifactId>slf4j-api</artifactId>`
     `</dependency>`
   * from the presence of following import in .java source files:
 
 `import org.slf4j.Logger;`
+
 `import org.slf4j.LoggerFactory;`
 * After analysis :
   * from presence in Analysis Service of external class and methods from package org.slf4j
